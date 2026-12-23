@@ -1,4 +1,4 @@
-# WARP subscription — собрано build_warp.py из 40 конфигов
+# WARP subscription — собрано build_warp.py из 41 конфигов
 # Правь confs/ и пересобирай; этот файл руками не редактируется.
 mixed-port: 7890
 allow-lan: false
@@ -53,11 +53,12 @@ proxy-groups:
       - "33 🌐 WARP"
       - "34 🌐 WARP"
       - "35 🌐 WARP"
-      - "36 🌐 WARP"
-      - "37 🇵🇱 WARP"
-      - "38 🌐 WARP"
+      - "36 🇩🇪 WARP"
+      - "37 🌐 WARP"
+      - "38 🇵🇱 WARP"
       - "39 🌐 WARP"
       - "40 🌐 WARP"
+      - "41 🌐 WARP"
 
   - name: "🚀 Основной"
     type: fallback
@@ -102,11 +103,12 @@ proxy-groups:
       - "33 🌐 WARP"
       - "34 🌐 WARP"
       - "35 🌐 WARP"
-      - "36 🌐 WARP"
-      - "37 🇵🇱 WARP"
-      - "38 🌐 WARP"
+      - "36 🇩🇪 WARP"
+      - "37 🌐 WARP"
+      - "38 🇵🇱 WARP"
       - "39 🌐 WARP"
       - "40 🌐 WARP"
+      - "41 🌐 WARP"
 
   - name: "📺 YouTube"
     type: load-balance
@@ -149,11 +151,12 @@ proxy-groups:
       - "33 🌐 WARP"
       - "34 🌐 WARP"
       - "35 🌐 WARP"
-      - "36 🌐 WARP"
-      - "37 🇵🇱 WARP"
-      - "38 🌐 WARP"
+      - "36 🇩🇪 WARP"
+      - "37 🌐 WARP"
+      - "38 🇵🇱 WARP"
       - "39 🌐 WARP"
       - "40 🌐 WARP"
+      - "41 🌐 WARP"
 
   - name: "🇩🇪 Германия"
     type: url-test
@@ -163,6 +166,7 @@ proxy-groups:
     lazy: true
     proxies:
       - "1 🇩🇪 WARP"
+      - "36 🇩🇪 WARP"
 
   - name: "🇵🇱 Польша"
     type: url-test
@@ -171,7 +175,7 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "37 🇵🇱 WARP"
+      - "38 🇵🇱 WARP"
 
   - name: "📊 Тест всех"
     type: url-test
@@ -215,11 +219,12 @@ proxy-groups:
       - "33 🌐 WARP"
       - "34 🌐 WARP"
       - "35 🌐 WARP"
-      - "36 🌐 WARP"
-      - "37 🇵🇱 WARP"
-      - "38 🌐 WARP"
+      - "36 🇩🇪 WARP"
+      - "37 🌐 WARP"
+      - "38 🇵🇱 WARP"
       - "39 🌐 WARP"
       - "40 🌐 WARP"
+      - "41 🌐 WARP"
 
 rules:
   - DOMAIN-SUFFIX,youtube.com,📺 YouTube
@@ -853,7 +858,23 @@ proxies:
     persistent-keepalive: 25
     amnezia-wg-option: *awg5
 
-  - name: "36 🌐 WARP"
+  - name: "36 🇩🇪 WARP"
+    type: wireguard
+    server: "tel.de.llimonix.pw"
+    port: 4500
+    private-key: "qAhpyzQ8wK8+FcRb7NB+I0QB5fkFG1q5uYvnzH+1O2U="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+    udp: true
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:87fd:ac08:cd89:8362:c1c3
+    allowed-ips:
+      - '0.0.0.0/0'
+      - '::/0'
+    mtu: 1280
+    persistent-keepalive: 25
+    amnezia-wg-option: *awg1
+
+  - name: "37 🌐 WARP"
     type: wireguard
     server: "engage.cloudflareclient.com"
     port: 2408
@@ -879,7 +900,7 @@ proxies:
       h4: 4
       i1: "<b 0xc900000001014100002c79da6a03047205aa172c81dce0b18e71abafa25fef5cc96939945940f7f64f0f63b0184468adead3f9e21c96>"
 
-  - name: "37 🇵🇱 WARP"
+  - name: "38 🇵🇱 WARP"
     type: wireguard
     server: "tel.pl.llimonix.pw"
     port: 4500
@@ -905,7 +926,7 @@ proxies:
       h4: 4
       i1: "<b 0xc100000001018d00002c9edbf9acc115030a407ede5afa8941deb914034f1d380aa861e1d78aff0263ff3e661ca1f76612889bc75efb>"
 
-  - name: "38 🌐 WARP"
+  - name: "39 🌐 WARP"
     type: wireguard
     server: "8.35.211.13"
     port: 1701
@@ -921,7 +942,7 @@ proxies:
     persistent-keepalive: 25
     amnezia-wg-option: *awg3
 
-  - name: "39 🌐 WARP"
+  - name: "40 🌐 WARP"
     type: wireguard
     server: "engage.cloudflareclient.com"
     port: 5956
@@ -937,7 +958,7 @@ proxies:
     persistent-keepalive: 25
     amnezia-wg-option: *awg1
 
-  - name: "40 🌐 WARP"
+  - name: "41 🌐 WARP"
     type: wireguard
     server: "8.39.125.69"
     port: 1387
